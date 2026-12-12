@@ -4,27 +4,29 @@ import {
   PageIntro,
 } from "../components/SharedSections";
 
+const BASE = import.meta.env.BASE_URL;
+
 const VIDEOS = [
   {
-    src: "/media/care-21.23.12.mp4",
-    poster: "/media/care-21.23.12.jpg",
-    caption: "/captions/care-12.vtt",
+    src: `${BASE}media/care-21.23.12.mp4`,
+    poster: `${BASE}media/care-21.23.12.jpg`,
+    caption: `${BASE}captions/care-12.vtt`,
     title: "Time together in a living room",
     transcript:
       "Yeah, this one’s going to be the longer one, but you guys are doing amazing. I’ve got my blue on. This is good.",
   },
   {
-    src: "/media/care-21.23.06.mp4",
-    poster: "/media/care-21.23.06.jpg",
-    caption: "/captions/care-06.vtt",
+    src: `${BASE}media/care-21.23.06.mp4`,
+    poster: `${BASE}media/care-21.23.06.jpg`,
+    caption: `${BASE}captions/care-06.vtt`,
     title: "A moment at home",
     transcript:
       "Okay, so it’s a little low, 103, 164, but what is usually his normal? What’s his normal? What’s his normal blood pressure?",
   },
   {
-    src: "/media/care-21.23.02.mp4",
-    poster: "/media/care-21.23.02.jpg",
-    caption: "/captions/care-02.vtt",
+    src: `${BASE}media/care-21.23.02.mp4`,
+    poster: `${BASE}media/care-21.23.02.jpg`,
+    caption: `${BASE}captions/care-02.vtt`,
     title: "People gathered beside a bed",
     transcript:
       "Counting aloud from one through thirty-eight, followed by forty through forty-five.",
